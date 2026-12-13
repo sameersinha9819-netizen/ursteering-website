@@ -1,93 +1,84 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ursteering | Self Drive Car Rental in Patna</title>
-<meta name="description" content="Book self-drive rental cars in Patna with Ursteering. Explore convenient and transparent car rental options.">
+<meta name="description" content="Book self-drive rental cars in Patna with Ursteering.">
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#0b1220;color:#fff}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#101b2e}
-.logo{font-size:27px;font-weight:800;color:#f5b942}
-nav a{color:white;text-decoration:none;margin-left:20px}
-.hero{padding:85px 7%;background:linear-gradient(120deg,#101b2e,#263c59)}
-.hero h1{font-size:clamp(36px,6vw,60px);margin:0 0 18px}
-.hero p{font-size:19px;color:#d5deea;max-width:600px;line-height:1.6}
-.btn{display:inline-block;background:#f5b942;color:#101827;padding:14px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:15px}
-section{padding:55px 7%}
-h2{font-size:32px;margin-bottom:12px}
-.sub{color:#b8c5d6;margin-bottom:30px}
-.cars{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
-.card{background:#17253a;padding:25px;border-radius:13px;border:1px solid #30435c}
-.car-icon{font-size:55px}
+body{margin:0;font-family:Arial,sans-serif;background:#0b1220;color:white}
+header{padding:22px 7%;display:flex;justify-content:space-between;background:#101b2e}
+.logo{font-size:27px;font-weight:bold;color:#f5b942}
+nav a{color:white;text-decoration:none;margin-left:15px}
+.hero{padding:75px 7%;background:linear-gradient(120deg,#101b2e,#263c59)}
+h1{font-size:clamp(36px,6vw,60px)}
+.hero p{font-size:19px;color:#d5deea;line-height:1.6}
+section{padding:50px 7%}
+.btn{display:inline-block;background:#f5b942;color:#101827;padding:14px 22px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:12px}
+.whatsapp{display:inline-block;background:#20c768;color:#062b16;padding:13px 18px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:12px}
+.cars,.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card,.feature{background:#17253a;padding:24px;border-radius:12px}
 .card h3{font-size:24px}
+.card p,.feature p{color:#c4cfdd;line-height:1.6}
 .price{font-size:27px;color:#f5b942;font-weight:bold}
-.card p{color:#c4cfdd;line-height:1.6}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
-.feature{background:#17253a;padding:22px;border-radius:10px}
-.feature h3{color:#f5b942}
-.contact{background:#17253a;text-align:center}
-footer{text-align:center;padding:25px;color:#9eacbd;background:#080e18}
-@media(max-width:600px){nav{display:none}.hero{padding-top:60px;padding-bottom:60px}}
+.contact{text-align:center;background:#17253a}
+footer{text-align:center;padding:25px;color:#9eacbd}
+.floating{position:fixed;right:15px;bottom:15px;background:#20c768;color:#062b16;padding:15px;border-radius:30px;text-decoration:none;font-weight:bold}
+@media(max-width:600px){nav{display:none}}
 </style>
 </head>
 <body>
 <header>
 <div class="logo">URSTEERING</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#cars">Our Cars</a>
-<a href="#why">Why Us</a>
-<a href="#contact">Contact</a>
-</nav>
+<nav><a href="#home">Home</a><a href="#cars">Our Cars</a><a href="#contact">Contact</a></nav>
 </header>
 
 <div class="hero" id="home">
 <h1>Your Journey.<br>Your Steering.</h1>
-<p>Discover the freedom of self-drive car rentals in Patna. Choose your car, plan your journey and enjoy the drive on your terms.</p>
-<a class="btn" href="#cars">Explore Our Cars</a>
+<p>Discover the freedom of self-drive car rentals in Patna. Choose your car and enjoy the drive on your terms.</p>
+<a class="btn" href="#cars">Explore Our Cars</a><br>
+<a class="whatsapp" href="https://wa.me/918544179518?text=Hello%20Ursteering%2C%20I%20want%20to%20enquire%20about%20a%20car." target="_blank">Book on WhatsApp</a>
 </div>
 
 <section id="cars">
 <h2>Choose Your Drive</h2>
-<p class="sub">Our available self-drive rental vehicles</p>
+<p>Our available rental vehicles</p>
 <div class="cars">
 <div class="card">
-<div class="car-icon">🚘</div>
+<div style="font-size:50px">🚘</div>
 <h3>Maruti Suzuki Dzire</h3>
-<p>Comfortable and practical for city rides and weekend journeys.</p>
-<div class="price">₹2,500 <small>/ day</small></div>
+<p>Comfortable for city rides and weekend journeys.</p>
+<div class="price">₹2,500 / day</div>
+<a class="whatsapp" href="https://wa.me/918544179518?text=Hello%2C%20I%20want%20to%20rent%20the%20Dzire." target="_blank">Enquire on WhatsApp</a>
 </div>
 <div class="card">
-<div class="car-icon">🚙</div>
+<div style="font-size:50px">🚙</div>
 <h3>Tata Safari</h3>
 <p>Spacious SUV comfort for family trips and longer journeys.</p>
-<div class="price">₹4,500 <small>/ day</small></div>
+<div class="price">₹4,500 / day</div>
+<a class="whatsapp" href="https://wa.me/918544179518?text=Hello%2C%20I%20want%20to%20rent%20the%20Tata%20Safari." target="_blank">Enquire on WhatsApp</a>
 </div>
 </div>
 </section>
 
-<section id="why">
+<section>
 <h2>Why Choose Ursteering?</h2>
-<p class="sub">A better way to experience self-drive rentals.</p>
 <div class="features">
 <div class="feature"><h3>Freedom to Drive</h3><p>Enjoy your journey at your own pace.</p></div>
 <div class="feature"><h3>Transparent Pricing</h3><p>Clear rental prices and terms.</p></div>
-<div class="feature"><h3>Easy Enquiry</h3><p>Get in touch to check availability and booking details.</p></div>
+<div class="feature"><h3>Easy Booking</h3><p>Contact us directly on WhatsApp.</p></div>
 </div>
 </section>
 
 <section class="contact" id="contact">
 <h2>Ready to Hit the Road?</h2>
-<p>Contact Ursteering for availability, packages and booking enquiries.</p>
-<p><strong>Serving Patna, Bihar</strong></p>
-<p>Booking contact details will be added before launch.</p>
+<p>Serving Patna, Bihar</p>
+<p>WhatsApp: +91 85441 79518</p>
+<a class="whatsapp" href="https://wa.me/918544179518" target="_blank">Chat with Us</a>
 </section>
 
-<footer>
-© 2026 Ursteering. All rights reserved. | Patna, Bihar
-</footer>
+<footer>© 2026 Ursteering. All rights reserved. | Patna, Bihar</footer>
+<a class="floating" href="https://wa.me/918544179518" target="_blank">WhatsApp Booking</a>
 </body>
 </html>
